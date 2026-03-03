@@ -1,0 +1,7 @@
+pydantic
+fastapi
+uvicorn
+transformers
+requests
+dotenv
+tqdm
